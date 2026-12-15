@@ -6,7 +6,12 @@ I bring together scientific research, pharmaceutical industry experience and AI-
 
 My focus is translating human-directed AI into rigorous scientific investigation and practical innovation, particularly in research and development and the life sciences.
 
-[ORCID — research profile](https://orcid.org/0009-0003-1014-4278)
+## Research profiles
+
+- [ORCID — Research Profile](https://orcid.org/0009-0003-1014-4278)
+- [Google Scholar — Publications and Citations](https://scholar.google.com/citations?user=WzJklhoAAAAJ)
+- [OpenAlex — Research Profile](https://openalex.org/A5138837005)
+- [DataCite Commons — Research Outputs](https://commons.datacite.org/orcid.org/0009-0003-1014-4278)
 
 ## Scientific foundations
 
@@ -14,6 +19,8 @@ Selected peer-reviewed chemistry publications:
 
 - *Organic Letters* (2005) — [DOI: 10.1021/ol050972h](https://doi.org/10.1021/ol050972h)
 - *Chemistry – A European Journal* (2013) — [DOI: 10.1002/chem.201203817](https://doi.org/10.1002/chem.201203817)
+
+These two peer-reviewed publications have received a combined total of 250 citations according to Google Scholar (December 15, 2026).
 
 ## Human-Directed AI Research
 
