@@ -40,6 +40,18 @@ These contributions are preprints and technical notes, distinct from the peer-re
 
 [Complete R12 version history](https://doi.org/10.5281/zenodo.18730759) · [Other research outputs via ORCID](https://orcid.org/0009-0003-1014-4278)
 
+### Selected case study: Neutron-star static tidal inference (STATIC TIDAL)
+
+This research investigates the distinction between exact identifiability of relativistic stellar matter from static tidal observables and stable inference of central thermodynamic properties from imperfect data. The two preprints address complementary mathematical questions within general relativity. A separate numerical companion provides reproducible scripts and supporting data for the second study.
+
+| Public release | Type | Original record |
+|---|---|---|
+| Static Tidal Identifiability of Relativistic Stellar Matter | Preprint | [DOI: 10.5281/zenodo.24615611](https://doi.org/10.5281/zenodo.24615611) |
+| Limits of Stable Inference of Neutron-Star Central Matter from Static Tides | Preprint | [DOI: 10.5281/zenodo.25244202](https://doi.org/10.5281/zenodo.25244202) |
+| Limits of Stable Inference of Neutron-Star Central Matter from Static Tides — Numerical Companion | Software and supporting data | [DOI: 10.5281/zenodo.25242805](https://doi.org/10.5281/zenodo.25242805) |
+
+Both manuscripts have been submitted to scientific journals. They are preprints, not accepted or peer-reviewed publications. AI assistance is disclosed in the manuscripts; independent specialist validation remains outstanding. The original Zenodo records provide the versioned research outputs and applicable licenses.
+
 ## Professional focus
 
 - AI-enabled scientific research and R&D innovation
